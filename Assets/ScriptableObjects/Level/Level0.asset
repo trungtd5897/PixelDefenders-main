@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8d320629ea5414c82d2ef933e56939, type: 3}
+  m_Name: Level0
+  m_EditorClassIdentifier: 
+  levelName: Level0
+  wavesToWin: 2
+  startingResources: 300
+  startingLives: 10
+  initialSpawnPosition: {x: -18, y: -2.4}
+  waves:
+  - {fileID: 11400000, guid: e14caaacab790604ab3b17e24ff92184, type: 2}
