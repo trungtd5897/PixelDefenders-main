@@ -10,10 +10,10 @@ public class Spawner : MonoBehaviour
     public static event Action<int> OnWaveChanged;
     public static event Action OnMissionComplete;
 
-    private WaveData[] _waves => LevelManager.Instance.CurrentLevel.waves;
+    private SubwaveData[] _waves => LevelManager.Instance.CurrentLevel.waves;
     private int _currentWaveIndex = 0;
     private int _waveCounter = 0;
-    private WaveData CurrentWave => _waves[_currentWaveIndex];
+    private SubwaveData CurrentWave => _waves[_currentWaveIndex];
 
     private float _spawnTimer;
     private float _spawnCounter;

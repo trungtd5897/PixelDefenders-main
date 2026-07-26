@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   lives: 2
   damage: 1
-  minSpeed: 5
-  maxSpeed: 5
+  minSpeed: 3
+  maxSpeed: 4
   resourceReward: 2

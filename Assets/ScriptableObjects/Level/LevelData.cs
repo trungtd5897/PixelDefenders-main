@@ -10,7 +10,7 @@ public class LevelData : ScriptableObject
 
     public Vector2 initialSpawnPosition;
 
-    public WaveData[] waves;
+    public SubwaveData[] waves;
 
     //public AudioClip backgroundMusic;
 }

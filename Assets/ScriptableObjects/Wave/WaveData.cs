@@ -1,7 +1,7 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "WaveData", menuName = "Scriptable Objects/WaveData")]
-public class WaveData : ScriptableObject
+[CreateAssetMenu(fileName = "SubwaveData", menuName = "Scriptable Objects/SubwaveData")]
+public class SubwaveData : ScriptableObject
 {
     public EnemyType enemyType;
     public float spawnInterval;
