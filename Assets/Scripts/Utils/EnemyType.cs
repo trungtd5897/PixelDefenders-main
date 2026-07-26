@@ -10,5 +10,6 @@ public enum EnemyType
     MummyOrc,
     WingedRabbit,
     Vampire,
-    TT_NormalOrc
+    TT_NormalOrc,
+    TT_LittleGoblin
 }

@@ -1940,6 +1940,52 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!1 &586408309
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 586408310}
+  - component: {fileID: 586408311}
+  m_Layer: 0
+  m_Name: '2_TT_LittleGoblinPool '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &586408310
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 586408309}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.12, y: -0.73, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2015952778}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &586408311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 586408309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 632ea8200d298b84d8158ff816a85693, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 3856578756706975724, guid: af58a1fcd62a8764dad0939d826b052a, type: 3}
+  poolSize: 5
 --- !u!1 &641922680
 GameObject:
   m_ObjectHideFlags: 0
@@ -5673,8 +5719,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   allLevels:
-  - {fileID: 11400000, guid: 340507e07fbf38d45b92ff667398162c, type: 2}
   - {fileID: 11400000, guid: 22ecb94ed854eeb4e95f7c035d06c37e, type: 2}
+  - {fileID: 11400000, guid: 340507e07fbf38d45b92ff667398162c, type: 2}
   - {fileID: 11400000, guid: 6838d55c9096a354088543404966d802, type: 2}
   - {fileID: 11400000, guid: 5561287cbe01d8f469e161472553653d, type: 2}
 --- !u!4 &1777610527
@@ -6338,6 +6384,7 @@ MonoBehaviour:
   mummyOrcPool: {fileID: 879229348}
   wingedRabbitPool: {fileID: 53934916}
   TT_NormalOrcPool: {fileID: 78526717}
+  TT_LittleGoblinPool: {fileID: 586408311}
   vampirePool: {fileID: 828252238}
 --- !u!4 &2015952778
 Transform:
@@ -6355,6 +6402,7 @@ Transform:
   - {fileID: 1985934182}
   - {fileID: 78526718}
   - {fileID: 2088663786}
+  - {fileID: 586408310}
   - {fileID: 828252237}
   - {fileID: 879229349}
   - {fileID: 384117221}

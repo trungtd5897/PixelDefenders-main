@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed8a038efccd1cf4dac95b1f499f1cad, type: 3}
   m_Name: 1_TT_NormalOrc
   m_EditorClassIdentifier: 
-  lives: 2
+  lives: 3
   damage: 1
   minSpeed: 1
   maxSpeed: 2

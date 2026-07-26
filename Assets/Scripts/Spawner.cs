@@ -27,6 +27,7 @@ public class Spawner : MonoBehaviour
     [SerializeField] private ObjectPooler mummyOrcPool;
     [SerializeField] private ObjectPooler wingedRabbitPool;
     [SerializeField] private ObjectPooler TT_NormalOrcPool;
+    [SerializeField] private ObjectPooler TT_LittleGoblinPool;
     [SerializeField] private ObjectPooler vampirePool;
 
 
@@ -52,6 +53,7 @@ public class Spawner : MonoBehaviour
             { EnemyType.MummyOrc, mummyOrcPool},
             { EnemyType.WingedRabbit, wingedRabbitPool},
             { EnemyType.TT_NormalOrc, TT_NormalOrcPool},
+            { EnemyType.TT_LittleGoblin, TT_LittleGoblinPool},
             { EnemyType.Vampire, vampirePool}
         };
 

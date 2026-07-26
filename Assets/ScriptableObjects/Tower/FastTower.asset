@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   range: 7
   shootInterval: 0.7
-  projectileSpeed: 10
-  projectileDuration: 2
+  projectileSpeed: 15
+  projectileDuration: 1.5
   projectileSize: 1
   damage: 1
   cost: 50

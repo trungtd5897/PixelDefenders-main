@@ -13,9 +13,13 @@ MonoBehaviour:
   m_Name: Level1
   m_EditorClassIdentifier: 
   levelName: Level1
-  wavesToWin: 2
-  startingResources: 300
+  wavesToWin: 5
+  startingResources: 90
   startingLives: 10
-  initialSpawnPosition: {x: -12.5, y: 8.5}
+  initialSpawnPosition: {x: -11.2, y: 8.52}
   waves:
+  - {fileID: 11400000, guid: 13ddaf497e27ae04493f5801e6bc04d8, type: 2}
+  - {fileID: 11400000, guid: f1f47a760a4c278408f2739c7c451598, type: 2}
+  - {fileID: 11400000, guid: b6a333d4a421de341b51463454f0e50e, type: 2}
+  - {fileID: 11400000, guid: 0889ce0a369a52c4ab2ef3448b74cc20, type: 2}
   - {fileID: 11400000, guid: e14caaacab790604ab3b17e24ff92184, type: 2}
