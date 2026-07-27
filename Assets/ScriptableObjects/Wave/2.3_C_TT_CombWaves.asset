@@ -12,5 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4c6a25583e67ec47a5750d0e3c6cd4c, type: 3}
   m_Name: 2.3_C_TT_CombWaves
   m_EditorClassIdentifier: Assembly-CSharp::CombinationWaveData
-  waves:
-  - {fileID: 11400000, guid: b6a333d4a421de341b51463454f0e50e, type: 2}
+  subwaves: []
