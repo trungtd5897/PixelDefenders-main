@@ -105,7 +105,7 @@ public class Spawner : MonoBehaviour
                 _spawnTimer = 0f;
                 _isBetweenWaves = false;
             }
-        }
+        }// trong thời gian chờ wave
         else
         {
             _spawnTimer -= Time.deltaTime;
@@ -113,7 +113,7 @@ public class Spawner : MonoBehaviour
             {
                 _spawnTimer = CurrentWave.spawnInterval;
                 SpawnEnemy();
-                _spawnCounter++;
+                _spawnCounter++;// khi nào spawn enemy thì spawn counter tăng lên 1
             }
             else if (_spawnCounter >= CurrentWave.enemiesPerWave && _enemiesRemoved >= CurrentWave.enemiesPerWave)
             {
@@ -139,7 +139,7 @@ public class Spawner : MonoBehaviour
 
             float healthMultiplier = 1f + (_waveCounter * 0.4f); // +40% per wave
             Enemy enemy = spawnedObject.GetComponent<Enemy>();
-            enemy.Initialize(_currentPath, healthMultiplier);
+            enemy.Initialize(_currentPath, healthMultiplier);// health multiplier tăng theo wave, wave càng cao thì enemy càng khỏe
 
             spawnedObject.SetActive(true);
         }
