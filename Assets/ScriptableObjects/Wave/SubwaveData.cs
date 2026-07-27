@@ -7,4 +7,5 @@ public class SubwaveData : ScriptableObject
     public float spawnInterval;
     public int enemiesPerWave;
     public AudioClip waveSpawnClip;
+    public PathEnum path;
 }
